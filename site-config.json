@@ -1,0 +1,108 @@
+{
+  "site": {
+    "name": "West Photographer",
+    "tagline": "Family & portrait photography in Stone Mountain & Atlanta",
+    "description": "Clean, true-to-you images. Simple booking. Fast turnaround.",
+    "url": "http://localhost:3000",
+    "logo": "West Photographer"
+  },
+  "contact": {
+    "business_name": "West Photographer",
+    "photographer": "Weston Uwumuremyi",
+    "phone": "470-506-8368",
+    "email": "westonuwumuremyi@gmail.com",
+    "location": "Stone Mountain / Atlanta, GA",
+    "address": "957 Dunston Ln Stone Mountain Georgia",
+    "instagram": "https://www.instagram.com/west_photograph/",
+    "booking_url": "https://westphotographer.pixieset.com/booking/signature-mini-family-session-stone-mountain-park"
+  },
+  "services": {
+    "signature_mini": {
+      "name": "Signature Mini Family Session",
+      "price": 200,
+      "duration": "35 minutes",
+      "deliverables": "20 fully edited, high-resolution images",
+      "location": "Stone Mountain Park",
+      "retainer": 50,
+      "balance": 150,
+      "description": "Enjoy a relaxed experience designed to bring out natural smiles and real connections. These sessions are perfect for updating family portraits, creating holiday cards, or celebrating life's milestones with the people you love most."
+    }
+  },
+  "navigation": [
+    { "name": "Home", "path": "/" },
+    { "name": "Portfolio", "path": "/portfolio" },
+    { "name": "Services", "path": "/services" },
+    { "name": "About", "path": "/about" },
+    { "name": "Contact", "path": "/contact" },
+    { "name": "Legal", "path": "/legal" }
+  ],
+  "seo": {
+    "title": "West Photographer - Family & Portrait Photography Stone Mountain Atlanta",
+    "meta_description": "Professional family and portrait photography in Stone Mountain and Atlanta, GA. Beautiful, authentic images with simple booking and fast turnaround. Book your session today.",
+    "keywords": [
+      "Stone Mountain photographer",
+      "Atlanta family photographer", 
+      "Atlanta portrait photographer",
+      "family photography Stone Mountain",
+      "portrait photography Atlanta",
+      "Stone Mountain family photos",
+      "Atlanta headshots",
+      "professional photographer Georgia"
+    ],
+    "og_image": "/images/hero-image.jpg",
+    "canonical_url": "http://localhost:3000"
+  },
+  "features": {
+    "responsive": true,
+    "mobile_optimized": true,
+    "sticky_booking_button": true,
+    "portfolio_filtering": true,
+    "lightbox_gallery": true,
+    "contact_form": true,
+    "instagram_integration": true,
+    "seo_optimized": true,
+    "accessibility_compliant": true
+  },
+  "design": {
+    "style": "minimal, editorial, lots of white space",
+    "color_palette": {
+      "primary": "#000000",
+      "secondary": "#ffffff", 
+      "accent": "#8b5a2b",
+      "gray_variants": ["#f7f8f9", "#e1e5e9", "#c7cdd3", "#9ca3af", "#6b7280", "#4b5563", "#374151"]
+    },
+    "fonts": {
+      "heading": "Playfair Display, serif",
+      "body": "Inter, sans-serif"
+    },
+    "buttons": "high contrast, rounded-md, clear hover states"
+  },
+  "technical": {
+    "framework": "React 19.0.0",
+    "styling": "Custom CSS with CSS Variables + Tailwind utilities",
+    "components": "Shadcn/UI components",
+    "routing": "React Router DOM",
+    "notifications": "Sonner toast library",
+    "icons": "Lucide React",
+    "fonts": "@fontsource packages",
+    "responsive_breakpoints": {
+      "mobile": "375px",
+      "tablet": "640px", 
+      "desktop": "1024px",
+      "large": "1200px"
+    }
+  },
+  "content": {
+    "hero_title": "Family & portrait photography in Stone Mountain & Atlanta",
+    "hero_subtitle": "Clean, true-to-you images. Simple booking. Fast turnaround.",
+    "cta_primary": "Book Now",
+    "cta_secondary": "View Portfolio",
+    "about_photographer": "Weston Uwumuremyi specializes in capturing authentic portraits and lifestyle moments that tell your story. Each session is designed to be fun, stress-free, and full of genuine moments you'll want to treasure forever."
+  },
+  "performance": {
+    "image_optimization": "Responsive images with lazy loading",
+    "animation_performance": "Hardware-accelerated CSS animations",
+    "lighthouse_target": "90+ mobile score",
+    "accessibility": "ARIA labels, keyboard navigation, proper landmarks"
+  }
+}
